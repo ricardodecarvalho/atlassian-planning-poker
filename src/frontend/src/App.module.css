@@ -1,0 +1,56 @@
+.container {
+  /* padding: var(--ds-space-200); */
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-200);
+}
+
+.errorBox {
+  background-color: var(--ds-background-danger);
+  border: 1px solid var(--ds-border-danger);
+  border-radius: 4px;
+  padding: var(--ds-space-150);
+  color: var(--ds-text-danger);
+  font-size: 14px;
+}
+
+.loadingBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--ds-space-400);
+}
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ds-text-subtlest);
+  margin-bottom: var(--ds-space-100);
+}
+
+.cardGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-100);
+}
+
+.issueKey {
+  font-size: 13px;
+  color: var(--ds-text-subtle);
+  font-weight: 500;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--ds-border);
+  border-top-color: #0C66E4;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

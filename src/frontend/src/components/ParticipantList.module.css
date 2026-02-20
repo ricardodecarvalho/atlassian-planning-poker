@@ -1,0 +1,78 @@
+.title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ds-text-subtlest);
+  margin-bottom: var(--ds-space-075);
+}
+
+.empty {
+  color: var(--ds-text-subtlest);
+  font-size: 13px;
+  text-align: center;
+  padding: var(--ds-space-200);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ds-space-075) var(--ds-space-150);
+  border-radius: 4px;
+  background-color: var(--ds-background-neutral-subtle);
+  border: 1px solid var(--ds-border);
+  margin-bottom: var(--ds-space-075);
+}
+
+.rowLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-075);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dotVoted {
+  background-color: var(--ds-background-success-bold);
+}
+
+.dotWaiting {
+  background-color: var(--ds-background-neutral-bold);
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.you {
+  font-size: 11px;
+  color: var(--ds-text-subtlest);
+}
+
+/* Badge variants */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badgePrimary {
+  background-color: var(--ds-background-selected);
+  color: var(--ds-text-selected);
+}
+
+.badgeDefault {
+  background-color: var(--ds-background-neutral);
+  color: var(--ds-text-subtle);
+}

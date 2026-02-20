@@ -1,0 +1,80 @@
+/* Atlaskit light theme design tokens — fallback for local dev */
+:root {
+  /* Text */
+  --ds-text: #172B4D;
+  --ds-text-subtle: #44546F;
+  --ds-text-subtlest: #626F86;
+  --ds-text-danger: #AE2A19;
+  --ds-text-success: #216E4E;
+  --ds-text-selected: #0C66E4;
+  --ds-text-inverse: #FFFFFF;
+
+  /* Backgrounds */
+  --ds-background-neutral: #F1F2F4;
+  --ds-background-neutral-subtle: #F7F8F9;
+  --ds-background-neutral-bold: #758195;
+  --ds-background-danger: #FFECEB;
+  --ds-background-success: #DCFFF1;
+  --ds-background-success-bold: #1F845A;
+  --ds-background-selected: #E9F2FF;
+  --ds-background-brand-bold: #0C66E4;
+  --ds-background-brand-bold-hovered: #0055CC;
+
+  /* Borders */
+  --ds-border: #B3BAC5;
+  --ds-border-danger: #E34935;
+  --ds-border-success: #22A06B;
+  --ds-border-selected: #0C66E4;
+
+  /* Spacing */
+  --ds-space-050: 4px;
+  --ds-space-075: 6px;
+  --ds-space-100: 8px;
+  --ds-space-150: 12px;
+  --ds-space-200: 16px;
+  --ds-space-400: 32px;
+}
+
+/* Atlaskit dark theme tokens — for local dev testing */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Text */
+    --ds-text: #B6C2CF;
+    --ds-text-subtle: #9FADBC;
+    --ds-text-subtlest: #8993A5;
+    --ds-text-danger: #FF9C8F;
+    --ds-text-success: #7EE2B8;
+    --ds-text-selected: #85B8FF;
+    --ds-text-inverse: #1D2125;
+
+    /* Backgrounds */
+    --ds-background-neutral: #282E33;
+    --ds-background-neutral-subtle: #22272B;
+    --ds-background-neutral-bold: #454F59;
+    --ds-background-danger: #42221F;
+    --ds-background-success: #1C3329;
+    --ds-background-success-bold: #22A06B;
+    --ds-background-selected: #1C2B41;
+    --ds-background-brand-bold: #579DFF;
+    --ds-background-brand-bold-hovered: #85B8FF;
+
+    /* Borders */
+    --ds-border: #454F59;
+    --ds-border-danger: #E34935;
+    --ds-border-success: #22A06B;
+    --ds-border-selected: #85B8FF;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  font-size: 14px;
+  background-color: transparent;
+  color: var(--ds-text);
+}
